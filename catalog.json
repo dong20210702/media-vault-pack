@@ -1,0 +1,115 @@
+{
+ "version": 1798866064,
+ "built": "2027-01-02",
+ "total": 709822,
+ "shards": [
+  {
+   "id": "real-drama-00-115328a7",
+   "kind": "real-drama",
+   "url": "https://cdn.jsdelivr.net/gh/dong20210702/media-vault-pack@main/real-drama-00-115328a7.jsonl.gz",
+   "bytes": 4008626,
+   "count": 60000
+  },
+  {
+   "id": "real-drama-01-5c439d7e",
+   "kind": "real-drama",
+   "url": "https://cdn.jsdelivr.net/gh/dong20210702/media-vault-pack@main/real-drama-01-5c439d7e.jsonl.gz",
+   "bytes": 3940596,
+   "count": 60000
+  },
+  {
+   "id": "real-drama-02-f1e0a1f8",
+   "kind": "real-drama",
+   "url": "https://cdn.jsdelivr.net/gh/dong20210702/media-vault-pack@main/real-drama-02-f1e0a1f8.jsonl.gz",
+   "bytes": 3648896,
+   "count": 48259
+  },
+  {
+   "id": "comic-drama-00-5cbe685e",
+   "kind": "comic-drama",
+   "url": "https://cdn.jsdelivr.net/gh/dong20210702/media-vault-pack@main/comic-drama-00-5cbe685e.jsonl.gz",
+   "bytes": 3164445,
+   "count": 60000
+  },
+  {
+   "id": "comic-drama-01-e530979e",
+   "kind": "comic-drama",
+   "url": "https://cdn.jsdelivr.net/gh/dong20210702/media-vault-pack@main/comic-drama-01-e530979e.jsonl.gz",
+   "bytes": 3294924,
+   "count": 60000
+  },
+  {
+   "id": "comic-drama-02-2680df15",
+   "kind": "comic-drama",
+   "url": "https://cdn.jsdelivr.net/gh/dong20210702/media-vault-pack@main/comic-drama-02-2680df15.jsonl.gz",
+   "bytes": 3294297,
+   "count": 60000
+  },
+  {
+   "id": "comic-drama-03-f811941e",
+   "kind": "comic-drama",
+   "url": "https://cdn.jsdelivr.net/gh/dong20210702/media-vault-pack@main/comic-drama-03-f811941e.jsonl.gz",
+   "bytes": 3369954,
+   "count": 60000
+  },
+  {
+   "id": "comic-drama-04-e8ba905b",
+   "kind": "comic-drama",
+   "url": "https://cdn.jsdelivr.net/gh/dong20210702/media-vault-pack@main/comic-drama-04-e8ba905b.jsonl.gz",
+   "bytes": 3454411,
+   "count": 60000
+  },
+  {
+   "id": "comic-drama-05-328b70b3",
+   "kind": "comic-drama",
+   "url": "https://cdn.jsdelivr.net/gh/dong20210702/media-vault-pack@main/comic-drama-05-328b70b3.jsonl.gz",
+   "bytes": 3500476,
+   "count": 60000
+  },
+  {
+   "id": "comic-drama-06-d6e917f4",
+   "kind": "comic-drama",
+   "url": "https://cdn.jsdelivr.net/gh/dong20210702/media-vault-pack@main/comic-drama-06-d6e917f4.jsonl.gz",
+   "bytes": 3538773,
+   "count": 60000
+  },
+  {
+   "id": "comic-drama-07-7ef809a2",
+   "kind": "comic-drama",
+   "url": "https://cdn.jsdelivr.net/gh/dong20210702/media-vault-pack@main/comic-drama-07-7ef809a2.jsonl.gz",
+   "bytes": 3555905,
+   "count": 60000
+  },
+  {
+   "id": "comic-drama-08-fe152388",
+   "kind": "comic-drama",
+   "url": "https://cdn.jsdelivr.net/gh/dong20210702/media-vault-pack@main/comic-drama-08-fe152388.jsonl.gz",
+   "bytes": 3651532,
+   "count": 60000
+  },
+  {
+   "id": "comic-drama-09-e2658d4d",
+   "kind": "comic-drama",
+   "url": "https://cdn.jsdelivr.net/gh/dong20210702/media-vault-pack@main/comic-drama-09-e2658d4d.jsonl.gz",
+   "bytes": 114579,
+   "count": 1563
+  }
+ ],
+ "gone": {
+  "id": "gone-980e0edf",
+  "url": "https://cdn.jsdelivr.net/gh/dong20210702/media-vault-pack@main/gone-980e0edf.txt.gz",
+  "bytes": 651591,
+  "count": 87215
+ },
+ "routes": [
+  "jsd:fastly.jsdelivr.net",
+  "jsd:cdn.jsdelivr.net",
+  "jsd:gcore.jsdelivr.net",
+  "raw:raw.githubusercontent.com",
+  "https://ghfast.top/",
+  "https://gh-proxy.com/",
+  "https://ghproxy.net/",
+  "https://gh.llkk.cc/",
+  "https://ghproxy.com/"
+ ]
+}
